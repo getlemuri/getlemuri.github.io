@@ -46,7 +46,7 @@ build/lemuri
 - Jump hosts like `ssh -J`; every host key at every hop is checked against `known_hosts`, new ones confirmed by hand.
 - Clickable terminal (interactive mode, off by default): after `ls`, double-click a folder to enter it or a text file to open it in `nano`.
 - Encrypted vault: passwords encrypted with AES-GCM under a key derived from the master password with Argon2id; key passphrases are never saved.
-- Local shell tab next to the servers.
+- Four themes (Lemuri, Night blue, Graphite, Light), terminal included, switched without a restart.
 - Data in `~/.lemuri`, in the same format as the first version of Lemuri.
 - Team sharing: send a host with its credentials to a teammate, sealed for them and signed by you, with no server or account. Keys are exchanged once (fingerprint compared by voice, or a 6-digit code on the same network). On a local network hosts go directly between PCs (UDP 47820 for discovery on private addresses, TCP 47821); otherwise as an encrypted text sent by email or chat.
 
