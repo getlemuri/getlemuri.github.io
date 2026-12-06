@@ -3,65 +3,116 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Lemuri: free, open-source SSH client for Linux servers and VPS</title>
-<meta name="description" content="Free, open-source SSH client for Linux. Host tree, split terminals, file transfers, live metrics, encrypted vault, team sharing.">
-<meta property="og:title" content="Lemuri: free, open-source SSH client for Linux servers and VPS">
-<meta property="og:description" content="Free, open-source SSH client for Linux. Host tree, split terminals, file transfers, live metrics, encrypted vault, team sharing.">
+<title>Lemuri: free, open-source SSH client and manager for Linux</title>
+<meta name="description" content="Lemuri is a free, open-source SSH client for Linux: a host tree, split and synced terminals, SFTP file transfers, live server metrics, an encrypted vault and team sharing with no account. Native Qt, for Ubuntu and Debian.">
+<meta name="theme-color" content="#0c0e0d">
+<meta property="og:title" content="Lemuri: free, open-source SSH client and manager for Linux">
+<meta property="og:description" content="Every server, one console. Host tree, split terminals, SFTP, live metrics, encrypted vault and team sharing with no account. Native, MIT licensed.">
 <meta property="og:type" content="website">
+<meta property="og:locale" content="en_US">
 <meta property="og:url" content="https://getlemuri.github.io/">
 <meta property="og:site_name" content="Lemuri">
 <meta property="og:image" content="https://getlemuri.github.io/og.png">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="Lemuri: the host tree next to a split SSH terminal">
+<meta property="og:video" content="https://getlemuri.github.io/video/lemuri.mp4">
+<meta property="og:video:type" content="video/mp4">
+<meta property="og:video:width" content="1920">
+<meta property="og:video:height" content="1080">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Lemuri: free, open-source SSH client for Linux servers and VPS">
-<meta name="twitter:description" content="Free, open-source SSH client for Linux. Host tree, split terminals, file transfers, live metrics, encrypted vault, team sharing.">
+<meta name="twitter:title" content="Lemuri: free, open-source SSH client and manager for Linux">
+<meta name="twitter:description" content="Every server, one console. Host tree, split terminals, SFTP, live metrics, encrypted vault and team sharing with no account.">
 <meta name="twitter:image" content="https://getlemuri.github.io/og.png">
 <meta name="twitter:image:alt" content="Lemuri: the host tree next to a split SSH terminal">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "SoftwareApplication",
-  "name": "Lemuri",
-  "url": "https://getlemuri.github.io/",
-  "description": "Free, open-source SSH client for Linux. Host tree, split terminals, file transfers, live metrics, encrypted vault, team sharing.",
-  "applicationCategory": "DeveloperApplication",
-  "applicationSubCategory": "SSH client",
-  "operatingSystem": "Linux",
-  "offers": {
-    "@type": "Offer",
-    "price": "0",
-    "priceCurrency": "USD"
-  },
-  "license": "https://opensource.org/licenses/MIT",
-  "downloadUrl": "https://github.com/getlemuri/lemuri/releases/latest",
-  "installUrl": "https://github.com/getlemuri/lemuri/releases/latest",
-  "screenshot": "https://getlemuri.github.io/og.png",
-  "image": "https://getlemuri.github.io/logo.png",
-  "video": {
-    "@type": "VideoObject",
-    "name": "Lemuri in 90 seconds",
-    "description": "A tour of Lemuri, the free SSH client for Linux: host tree, split and synced terminals, file transfers, server health, encrypted vault, team sharing and ghost mode.",
-    "thumbnailUrl": "https://getlemuri.github.io/video/lemuri-poster.jpg",
-    "contentUrl": "https://getlemuri.github.io/video/lemuri.mp4",
-    "uploadDate": "2026-11-26",
-    "duration": "PT1M30S"
-  },
-  "featureList": [
-    "Host tree with folders",
-    "Tabs and split terminals with synced typing",
-    "SFTP upload and download from the terminal",
-    "Live CPU, memory and disk metrics over SSH",
-    "Jump hosts (ssh -J) with host key checks",
-    "Encrypted password vault (AES-GCM, Argon2id)",
-    "Encrypted backup of hosts, vault and SSH keys",
-    "End-to-end encrypted sharing of hosts with a team",
-    "Ghost mode: a see-through terminal on the desktop",
-    "Signed automatic updates"
-  ],
-  "sameAs": [
-    "https://github.com/getlemuri/lemuri"
+  "@graph": [
+    {
+      "@type": "WebSite",
+      "@id": "https://getlemuri.github.io/#website",
+      "url": "https://getlemuri.github.io/",
+      "name": "Lemuri",
+      "inLanguage": "en",
+      "publisher": { "@id": "https://getlemuri.github.io/#org" }
+    },
+    {
+      "@type": "Organization",
+      "@id": "https://getlemuri.github.io/#org",
+      "name": "Lemuri contributors",
+      "url": "https://getlemuri.github.io/",
+      "logo": "https://getlemuri.github.io/logo.png",
+      "sameAs": ["https://github.com/getlemuri"]
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://getlemuri.github.io/#app",
+      "name": "Lemuri",
+      "url": "https://getlemuri.github.io/",
+      "description": "Free, open-source SSH client and manager for Linux: host tree, tabs and split terminals with synced typing, SFTP file transfers, live server metrics, encrypted password vault, encrypted backups and end-to-end encrypted sharing of hosts with a team.",
+      "applicationCategory": "DeveloperApplication",
+      "applicationSubCategory": "SSH client",
+      "operatingSystem": "Linux (Ubuntu 24.04 or later, Debian 12 or later)",
+      "softwareRequirements": "Qt 6, libssh, libvterm, OpenSSL 3",
+      "fileSize": "1.3MB",
+      "isAccessibleForFree": true,
+      "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
+      "license": "https://opensource.org/licenses/MIT",
+      "downloadUrl": "https://github.com/getlemuri/lemuri/releases/latest",
+      "releaseNotes": "https://github.com/getlemuri/lemuri/blob/main/CHANGELOG.md",
+      "codeRepository": "https://github.com/getlemuri/lemuri",
+      "screenshot": [
+        "https://getlemuri.github.io/shots/main.png",
+        "https://getlemuri.github.io/shots/sync.png",
+        "https://getlemuri.github.io/shots/files.png",
+        "https://getlemuri.github.io/shots/summary.png",
+        "https://getlemuri.github.io/shots/ghost.jpg"
+      ],
+      "image": "https://getlemuri.github.io/logo.png",
+      "author": { "@id": "https://getlemuri.github.io/#org" },
+      "featureList": [
+        "Host tree with nested folders and reachability status",
+        "Tabs and split terminals, up to four per tab, with synced typing",
+        "SFTP upload and download from the terminal and a two-pane files view",
+        "Live CPU, memory, disk, uptime and pending updates over SSH, no agent",
+        "Jump hosts (ssh -J) with host key checks at every hop",
+        "Import of ~/.ssh/config with ProxyJump and keys",
+        "Encrypted password vault (AES-GCM, Argon2id)",
+        "Encrypted one-file backup of hosts, vault and SSH keys",
+        "End-to-end encrypted sharing of hosts with a team, with no server or account",
+        "Notice when a server stops answering (network or VPN gone)",
+        "Ghost mode: a see-through terminal docked to a screen edge",
+        "Open a saved server from any terminal with lemuri --ssh",
+        "Signed packages and updates"
+      ],
+      "video": { "@id": "https://getlemuri.github.io/#video" }
+    },
+    {
+      "@type": "VideoObject",
+      "@id": "https://getlemuri.github.io/#video",
+      "name": "Lemuri in 90 seconds",
+      "description": "A tour of Lemuri, the free SSH client for Linux: host tree, split and synced terminals, file transfers, server health, encrypted vault, team sharing and ghost mode.",
+      "thumbnailUrl": "https://getlemuri.github.io/video/lemuri-poster.jpg",
+      "contentUrl": "https://getlemuri.github.io/video/lemuri.mp4",
+      "uploadDate": "2026-11-26",
+      "duration": "PT1M30S"
+    },
+    {
+      "@type": "FAQPage",
+      "@id": "https://getlemuri.github.io/#faq",
+      "mainEntity": [
+        { "@type": "Question", "name": "Is Lemuri free?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Lemuri is open source under the MIT license. There is no account, no subscription and no paid tier." } },
+        { "@type": "Question", "name": "Which Linux distributions does Lemuri run on?", "acceptedAnswer": { "@type": "Answer", "text": "Ubuntu 24.04, 26.04 and 26.10 from the PPA; Debian 12 and 13 (amd64 and arm64) from the openSUSE Build Service repository; the .deb from GitHub on Ubuntu 24.04 or newer and Debian 13 or newer. Elsewhere it builds from source with Qt 6.4 or newer." } },
+        { "@type": "Question", "name": "Does Lemuri run on Windows or macOS?", "acceptedAnswer": { "@type": "Answer", "text": "Not yet. Lemuri is developed and tested on Linux. It builds on macOS from source, but there is no tested Mac release yet, and Windows is not supported." } },
+        { "@type": "Question", "name": "Can I import my ~/.ssh/config?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. Lemuri lists every Host of ~/.ssh/config in a table, with ProxyJump and keys, and you tick the ones to import. Duplicates and git services start unticked." } },
+        { "@type": "Question", "name": "Do I need to install an agent on my servers?", "acceptedAnswer": { "@type": "Answer", "text": "No. CPU, memory, disks, uptime and pending updates are read over the SSH connection with standard commands." } },
+        { "@type": "Question", "name": "Where are my passwords stored?", "acceptedAnswer": { "@type": "Answer", "text": "In an encrypted vault on your computer, in ~/.lemuri: AES-GCM with a key derived from your master password with Argon2id. Passphrases of SSH keys are never saved." } },
+        { "@type": "Question", "name": "How can a team share hosts without a server?", "acceptedAnswer": { "@type": "Answer", "text": "Each person has a key pair. A host is sealed for the receiver and signed by the sender, then sent directly over the local network or as an encrypted text by email or chat. Keys are exchanged once, checked by fingerprint or by a 6-digit code on the same network." } },
+        { "@type": "Question", "name": "Can I open a saved server from my usual terminal?", "acceptedAnswer": { "@type": "Answer", "text": "Yes. lemuri --ssh NAME opens the shell of a saved server in the terminal you type it in, with its key, jump hosts and vault password. lemuri --ssh alone lists the servers." } },
+        { "@type": "Question", "name": "What does Lemuri do on my servers without being asked?", "acceptedAnswer": { "@type": "Answer", "text": "It checks whether each server answers on its SSH port and keeps a connection open to read its resources. Settings, Servers, Never turns both off. The details are in SECURITY.md." } }
+      ]
+    }
   ]
 }
 </script>
@@ -69,6 +120,7 @@
 <link rel="icon" type="image/png" sizes="64x64" href="icon-64.png">
 <link rel="apple-touch-icon" href="icon-180.png">
 <link rel="preload" href="fonts/inter-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="video/lemuri-poster.jpg" as="image" fetchpriority="high">
 <style>
   /* The fonts are served with the site, not by Google: the page contacts no one else. Licenses in fonts/. */
   @font-face {
@@ -155,7 +207,9 @@
   .hero .wrap.top { max-width: 1340px; }
   .hero .headline { display: flex; align-items: center; justify-content: center; gap: 6px; }
   .hero .headline #swirl { flex: none; width: clamp(64px, 11vw, 150px); height: clamp(64px, 11vw, 150px); margin: 0; }
-  .hero .pitch h1 { margin: 0; font-size: clamp(22px, 5.2vw, 54px); white-space: nowrap; }
+  .hero .pitch h1 { margin: 0; font-size: clamp(26px, 4.6vw, 50px); text-align: left; text-wrap: balance; }
+  .hero .eyebrow { margin: 0 0 6px; text-align: left; font-size: clamp(15px, 2vw, 20px); font-weight: 700; color: var(--muted); letter-spacing: .01em; }
+  .hero .eyebrow .water { background: linear-gradient(90deg, var(--water), var(--water-strong)); -webkit-background-clip: text; background-clip: text; color: transparent; }
   .hero .cta .subtitle { max-width: max(min(100%, 1100px, calc((100vh - 470px) * 16 / 9)), min(100%, 560px)); margin: 0 auto 20px; font-size: 17px; text-align: justify; text-align-last: center; hyphens: auto; }
   /* As wide as the screen's height lets it be, so the buttons stay in view too. */
   .film { margin: 12px auto 0; width: min(100%, 1100px, calc((100vh - 470px) * 16 / 9)); min-width: min(100%, 560px); }
@@ -269,6 +323,29 @@
   }
   .terminal .p { color: var(--ok); user-select: none; }
 
+
+  /* ── At a glance, FAQ, install, small pieces ── */
+  .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
+  section.facts { padding: 28px 0 0; }
+  .glance { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 14px; }
+  .glance li { background: var(--bg-2); border: 1px solid var(--border); border-radius: 12px; padding: 16px 18px; color: var(--muted); font-size: 15px; }
+  .glance li strong { display: block; color: var(--text); font-size: 17px; margin-bottom: 2px; }
+  kbd { font-family: var(--mono); font-size: 0.85em; padding: 1px 6px; border: 1px solid var(--border); border-bottom-width: 2px; border-radius: 5px; background: var(--surface); color: var(--text); }
+  .carousel .story .story-title { margin: 0 0 4px; font-size: 22px; font-weight: 700; color: var(--text); }
+  .compare .card h3 { font-size: 19px; }
+  .install h3.os { margin: 30px 0 4px; font-size: 19px; }
+  .install h3.os:first-child { margin-top: 0; }
+  .install .lead { margin: 0 0 10px; color: var(--muted); }
+  .faq { display: grid; gap: 10px; max-width: 860px; }
+  .faq details { background: var(--surface); border: 1px solid var(--border); border-radius: 12px; padding: 0 20px; }
+  .faq details[open] { border-color: var(--water-strong); }
+  .faq summary { cursor: pointer; list-style: none; padding: 16px 0; display: flex; justify-content: space-between; gap: 16px; align-items: center; }
+  .faq summary::-webkit-details-marker { display: none; }
+  .faq summary::after { content: "+"; color: var(--water); font-size: 22px; line-height: 1; flex: none; }
+  .faq details[open] summary::after { content: "−"; }
+  .faq summary h3 { margin: 0; font-size: 17px; }
+  .faq details p { margin: 0 0 18px; color: var(--muted); }
+
   footer { border-top: 1px solid var(--border); padding: 32px 0; color: var(--muted); font-size: 14px; }
   footer .wrap { display: flex; gap: 16px; flex-wrap: wrap; justify-content: space-between; }
 
@@ -280,6 +357,7 @@
     section { padding: 52px 0; }
     .hero { padding-top: 32px; }
   }
+  @media (max-width: 760px) { .hero .cta .subtitle { text-align: center; hyphens: manual; } }
   @media (prefers-reduced-motion: reduce) {
     html { scroll-behavior: auto; }
     .btn, .carousel .ring, .carousel .slide { transition: none; }
@@ -294,15 +372,15 @@
 <header class="bar">
   <div class="wrap">
     <a class="brand" href="/">
-      <img src="logo.png" width="48" height="48" alt="">
+      <img src="logo.png" width="48" height="48" alt="Lemuri logo">
       Lemuri
     </a>
     <nav>
-      <a class="optional" href="#gallery">Gallery</a>
       <a class="optional" href="#features">Features</a>
       <a class="optional" href="#team">Team sharing</a>
-      <a class="optional" href="#how">How to</a>
-      <a href="#download">Get it</a>
+      <a class="optional" href="#alternatives">Alternatives</a>
+      <a class="optional" href="#faq">FAQ</a>
+      <a href="#download">Install</a>
       <a class="link-github" href="https://github.com/getlemuri/lemuri">GitHub</a>
     </nav>
   </div>
@@ -314,7 +392,10 @@
       <div class="pitch">
       <div class="headline">
       <canvas id="swirl" width="680" height="680" aria-hidden="true"></canvas>
-      <h1>Every server. <span class="water">One console.</span></h1>
+      <div>
+        <p class="eyebrow">Every server. <span class="water">One console.</span></p>
+        <h1>The free, open-source <span class="water">SSH client for Linux</span></h1>
+      </div>
       </div>
       </div>
       <figure class="film" id="video">
@@ -323,27 +404,39 @@
           <source src="video/lemuri.mp4" type="video/mp4">
           <a href="video/lemuri.mp4">Watch the video (MP4)</a>
         </video>
+        <figcaption class="sr-only">Lemuri in 90 seconds: host tree, split and synced terminals, file transfers, server health, encrypted vault, team sharing and ghost mode.</figcaption>
       </figure>
       <div class="cta">
-        <p class="subtitle">A free, open-source SSH client for your servers and VPS. Light, fast, built around the shell.</p>
+        <p class="subtitle">Lemuri is an SSH manager for the servers and VPS you look after: a tree of hosts, split terminals, SFTP, live metrics and an encrypted vault, in one native app. No account, no subscription, no Electron.</p>
         <div class="actions">
           <a class="btn primary" id="get" href="#download">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12M7 10l5 5 5-5M5 21h14"/></svg>
-            <span>Get Lemuri</span>
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12M7 10l5 5 5-5M5 21h14"/></svg>
+            <span>Install on Ubuntu or Debian</span>
           </a>
           <a class="btn link-github" href="https://github.com/getlemuri/lemuri">
-            <svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.53-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.84 1.19 3.1 0 4.42-2.69 5.39-5.26 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5z"/></svg>
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .5a11.5 11.5 0 0 0-3.64 22.41c.58.1.79-.25.79-.56v-2c-3.2.7-3.88-1.37-3.88-1.37-.53-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.77 2.7 1.26 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.69 0-1.26.45-2.29 1.19-3.1-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.77 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.81 1.19 1.84 1.19 3.1 0 4.42-2.69 5.39-5.26 5.68.41.36.78 1.06.78 2.14v3.17c0 .31.21.67.8.56A11.5 11.5 0 0 0 12 .5z"/></svg>
             <span>Source on GitHub</span>
           </a>
         </div>
-        <p class="download-note" id="download-note">Free and open source · MIT license · Linux (apt or .deb)</p>
+        <p class="download-note" id="download-note">Free and open source · MIT license · Ubuntu and Debian, amd64 and arm64</p>
       </div>
     </div>
   </div>
 
+  <section class="facts" aria-label="Lemuri at a glance">
+    <div class="wrap">
+      <ul class="glance">
+        <li><strong>Native</strong>C++ and Qt 6. Starts in a blink, about 1.3&nbsp;MB.</li>
+        <li><strong>Private</strong>Your hosts stay on your PC. No cloud, no telemetry.</li>
+        <li><strong>Agentless</strong>Metrics and updates read over SSH. Nothing to install on servers.</li>
+        <li><strong>Open</strong>MIT license, signed packages, code on GitHub.</li>
+      </ul>
+    </div>
+  </section>
+
   <section id="gallery" class="carousel" aria-roledescription="carousel" aria-label="Screenshots">
     <div class="wrap">
-      <h2>Take it for a spin</h2>
+      <h2>See the SSH client at work</h2>
       <p class="intro">Real screens, made-up servers. Drag the wheel or use the arrows. Click the front one to zoom.</p>
     </div>
     <div class="stage">
@@ -366,106 +459,108 @@
       <div class="arrows"><button class="prev" type="button" aria-label="Previous">‹</button><button class="next" type="button" aria-label="Next">›</button></div>
     </div>
     <div class="wrap">
-      <div class="story" aria-live="polite"><h3></h3><p></p></div>
+      <div class="story" aria-live="polite"><p class="story-title"></p><p></p></div>
       <div class="dots"></div>
     </div>
   </section>
 
   <section id="features">
     <div class="wrap">
-      <h2>Built for people who live in SSH</h2>
-      <p class="intro">Dozens of servers at hand. Nothing between you and the shell.</p>
+      <h2>An SSH manager built for people who live in the shell</h2>
+      <p class="intro">Dozens of servers at hand, nothing between you and the terminal. Everything below is in the free app.</p>
       <div class="rows">
         <div class="row">
           <div class="window"><img src="shots/main-card.png" width="1040" height="650" loading="lazy" alt="The host tree with folders, coloured status of every host and the number of open sessions, next to a split terminal"></div>
           <div>
-            <h3>Every host, one tree</h3>
-            <p>Nested folders you can drag. A coloured dot shows which servers answer. A badge counts open sessions. Double-click to connect, right-click for the rest.</p>
+            <h3>Organise every SSH host in one tree</h3>
+            <p>Nested folders you can drag. A coloured dot shows which servers answer, a badge counts the open sessions. Double-click to connect, right-click for the rest.</p>
+            <p>Already have a <code>~/.ssh/config</code>? Import it with <code>ProxyJump</code> and keys in one table.</p>
           </div>
         </div>
         <div class="row">
           <div class="window"><img src="shots/sync-card.png" width="1040" height="650" loading="lazy" alt="A tab split in two terminals with sync on: the same command typed in both"></div>
           <div>
-            <h3>Tabs, split panes, sync</h3>
-            <p>One tab per session. Split any terminal, side by side or stacked, on any host. Turn on sync to type in every pane at once.</p>
-          </div>
-        </div>
-        <div class="row">
-          <div class="window"><img src="shots/transfers-card.png" width="880" height="360" loading="lazy" alt="Right-click on notes.txt after ls: the menu offers Upload files to the current folder and Download notes.txt"><img class="below" src="shots/progress-card.png" width="1040" height="58" loading="lazy" alt="The status bar during a download: app.log at 64 percent, one more transfer queued, with a progress bar and a cancel button"></div>
-          <div>
-            <h3>Upload and download, from the terminal</h3>
-            <p><strong>Upload:</strong> drag files onto a terminal, or right-click › <em>Upload files to the current folder…</em>. They land in the shell's folder.</p><p><strong>Download:</strong> after <code>ls</code>, right-click a name › <em>Download "name"…</em>.</p><p>Lemuri warns before overwriting. Progress and cancel are in the status bar.</p>
-          </div>
-        </div>
-        <div class="row">
-          <div class="window"><img src="shots/files-card.png" width="1040" height="650" loading="lazy" alt="The files view: this computer on the left, the server on the right"></div>
-          <div>
-            <h3>Files side by side</h3>
-            <p>Click the folder icon above a terminal. Your computer on the left, the server on the right. Drag or double-click to copy. Rename, delete and new folder on both sides. Click again for the shell.</p>
+            <h3>Tabs, split terminals and synced typing</h3>
+            <p>One tab per session. Split any terminal side by side or stacked, on the same host or another, up to four in a grid. Turn on <strong>sync</strong> and what you type goes to every pane: one <code>apt upgrade</code>, four servers.</p>
           </div>
         </div>
         <div class="row">
           <div class="window"><img src="shots/launch-card.png" width="1040" height="650" loading="lazy" alt="Four servers in a grid, with the menu of recent servers and launch groups"></div>
           <div>
             <h3>Launch groups and recent servers</h3>
-            <p>Save a group of servers once. Open them all split in one tab, up to four as a grid. Or right-click a folder › <em>Open all, split</em>. <kbd>Ctrl+Shift+O</kbd> lists your last five servers.</p>
+            <p>Save a group of servers once and open them all, split, in one click. Or right-click a folder › <em>Open all, split</em>. <kbd>Ctrl</kbd>+<kbd>Shift</kbd>+<kbd>O</kbd> lists your last five servers.</p>
+          </div>
+        </div>
+        <div class="row">
+          <div class="window"><img src="shots/transfers-card.png" width="880" height="360" loading="lazy" alt="Right-click on notes.txt after ls: the menu offers Upload files to the current folder and Download notes.txt"><img class="below" src="shots/progress-card.png" width="1040" height="58" loading="lazy" alt="The status bar during a download: app.log at 64 percent, one more transfer queued, with a progress bar and a cancel button"></div>
+          <div>
+            <h3>SFTP upload and download, right from the terminal</h3>
+            <p><strong>Upload:</strong> drag files onto a terminal. They land in the shell's current folder.</p>
+            <p><strong>Download:</strong> after <code>ls</code>, right-click a name › <em>Download</em>.</p>
+            <p>Over the connection already open; downloads run as fast as OpenSSH's <code>sftp</code>. Lemuri warns before overwriting anything.</p>
+          </div>
+        </div>
+        <div class="row">
+          <div class="window"><img src="shots/files-card.png" width="1040" height="650" loading="lazy" alt="The files view: the files of this computer on the left, those of the server on the right"></div>
+          <div>
+            <h3>A two-pane file manager over the terminal</h3>
+            <p>The folder button lowers your files and the server's like a drawer, with the prompt still in sight below. Drag or double-click to copy across; rename, delete and new folder on both sides.</p>
           </div>
         </div>
         <div class="row">
           <div class="window"><img src="shots/summary-card.png" width="1040" height="650" loading="lazy" alt="The summary of db-01: CPU, memory, disks, uptime, pending updates and reboot"></div>
           <div>
-            <h3>Live metrics, updates, reboots</h3>
-            <p>CPU, memory, disks and uptime, read over SSH. Pending updates, security fixes, reboot needed. No agent to install.</p>
+            <h3>Server monitoring without an agent</h3>
+            <p>CPU, memory, disks and uptime, pending updates and how many are security fixes, and whether a reboot is needed. All read over SSH. The <em>Datacenter</em> page shows the whole fleet at a glance.</p>
+            <p>Network or VPN gone? The terminal says the server stopped answering, and for how long, instead of just freezing.</p>
           </div>
         </div>
         <div class="row">
           <div class="window"><img src="shots/ghost-card.jpg" width="1040" height="585" loading="lazy" alt="Ghost mode: the console as a see-through panel on the desktop"></div>
           <div>
-            <h3>Ghost mode</h3>
-            <p>A see-through terminal on your desktop, like a conky widget. Pin it to any edge and resize it. F11 hides it and brings it back.</p>
+            <h3>Ghost mode: a see-through terminal on your desktop</h3>
+            <p>The console becomes a transparent panel docked to any edge of the screen, like a conky widget that answers back. <kbd>F11</kbd> hides it and brings it back.</p>
           </div>
         </div>
         <div class="row">
           <div class="window"><img src="shots/backup-card.png" width="680" height="553" loading="lazy" alt="Export everything: the SSH keys to include, ticked, and a passphrase for the file"></div>
           <div>
-            <h3>Backup to another PC</h3>
-            <p>One encrypted file: hosts, vault and the SSH keys you pick. Import it on the new PC. Nothing in <code>~/.ssh</code> is overwritten.</p>
-          </div>
-        </div>
-        <div class="row">
-          <div class="window"><img src="shots/sshimport-card.png" width="824" height="353" loading="lazy" alt="The import of ~/.ssh/config: a table of hosts with jump hosts and keys, duplicates unticked"></div>
-          <div>
-            <h3>Import your ~/.ssh/config</h3>
-            <p>Every <code>Host</code> in a table, with <code>ProxyJump</code> and keys. Duplicates and git services start unticked.</p>
+            <h3>Encrypted backup: move to a new laptop in one file</h3>
+            <p>Hosts, vault and the SSH keys you pick, in one encrypted file. Import it on the new PC. Nothing in <code>~/.ssh</code> is ever overwritten.</p>
           </div>
         </div>
       </div>
       <h3 class="also">Also in the box</h3>
       <div class="grid">
         <div class="card">
-          <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M3 12h4M10 12h4M17 12h4"/><circle cx="8.5" cy="12" r="1.5"/><circle cx="15.5" cy="12" r="1.5"/></svg></div>
+          <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12h4M10 12h4M17 12h4"/><circle cx="8.5" cy="12" r="1.5"/><circle cx="15.5" cy="12" r="1.5"/></svg></div>
           <h3>Jump hosts, verified keys</h3>
-          <p>Go through one or more bastions, like <code>ssh -J</code>. Every host key is checked against <code>known_hosts</code>. New keys need your OK.</p>
+          <p>Through one or more bastions, like <code>ssh -J</code>. Every host key at every hop is checked against <code>known_hosts</code>.</p>
         </div>
         <div class="card">
-          <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 4l7 17 2.5-7.5L21 11z"/></svg></div>
+          <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 11h14v10H5zM8 11V7a4 4 0 0 1 8 0v4"/></svg></div>
+          <h3>Encrypted password vault</h3>
+          <p>AES-GCM, with the key derived from your master password by Argon2id. Passphrases of SSH keys are never saved. One-time codes (2FA) are asked when the server wants them.</p>
+        </div>
+        <div class="card">
+          <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 17l6-5-6-5M12 19h8"/></svg></div>
+          <h3>Works from your usual terminal</h3>
+          <p><code>lemuri --ssh db-01</code> opens a saved server in GNOME Terminal, Terminator or any other, with its key, jump hosts and vault password.</p>
+        </div>
+        <div class="card">
+          <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4l7 17 2.5-7.5L21 11z"/></svg></div>
           <h3>A clickable terminal</h3>
-          <p>After <code>ls</code>, double-click a folder to enter it or a file to open it in <code>nano</code>. Lemuri types the command for you, in plain sight. Turn it on in Settings › <em>Interactive mode</em>.</p>
+          <p>After <code>ls</code>, double-click a folder to enter it or a file to open it in <code>nano</code>. Lemuri types the command for you, in plain sight. Off until you turn it on.</p>
         </div>
         <div class="card">
-          <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 11h14v10H5zM8 11V7a4 4 0 0 1 8 0v4"/></svg></div>
-          <h3>Encrypted vault</h3>
-          <p>Passwords encrypted with AES-GCM. The key comes from your master password via Argon2id. Key passphrases are never saved.</p>
+          <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 0 0 18z" fill="currentColor"/></svg></div>
+          <h3>Themes, fonts and colours</h3>
+          <p>Four themes, terminal included, switched without a restart. Pick the font, its size and the colours; <kbd>Ctrl</kbd>+<kbd>+</kbd> zooms one terminal.</p>
         </div>
         <div class="card">
-          <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 0 0 18z" fill="currentColor"/></svg></div>
-          <h3>Four themes</h3>
-          <p>Lemuri, Night blue, Graphite and Light. The terminal follows. Switch without a restart.</p>
-        </div>
-        <div class="card">
-          <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 1 1-3-6.7L21 8M21 3v5h-5"/></svg></div>
-          <h3>Signed updates, in one click</h3>
-          <p>Lemuri tells you when a new version is out and installs it. Every package is signed and checked first.</p>
+          <div class="icon"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 12a9 9 0 1 1-3-6.7L21 8M21 3v5h-5"/></svg></div>
+          <h3>Signed packages and updates</h3>
+          <p>From the PPA or the Debian repository, apt keeps Lemuri up to date. The .deb from GitHub updates itself, and every package is signed and checked first.</p>
         </div>
       </div>
     </div>
@@ -474,79 +569,122 @@
   <section id="team" class="team">
     <div class="wrap split">
       <div>
-        <h2>Hand over a server,<br>not a password in chat</h2>
-        <p class="intro">Send a host and its password in two clicks. Sealed for them, signed by you. No server, no account.</p>
+        <h2>Share SSH hosts with your team, not passwords in chat</h2>
+        <p class="intro">Send a host and its password in two clicks. Sealed for them, signed by you. No server, no account, no cloud in between.</p>
         <ol class="steps">
-          <li><strong>Exchange keys, once</strong>Swap a one-line key and compare fingerprints. On the same network, use a 6-digit code.</li>
-          <li><strong>Send a host</strong>On the same network it goes straight to their PC. Otherwise, send an encrypted text.</li>
-          <li><strong>Accept it</strong>They see who sent it. Accept, decline or decide later.</li>
+          <li><strong>Exchange keys, once</strong>Swap a one-line key and compare fingerprints. On the same network, a 6-digit code is enough.</li>
+          <li><strong>Send a host</strong>On the same network it goes straight to their PC. Otherwise, as an encrypted text by email or chat.</li>
+          <li><strong>Accept it</strong>They see who sent it. Accept into a folder, decline, or decide later.</li>
         </ol>
       </div>
       <div class="window"><img src="shots/share-card.jpg" width="1040" height="585" loading="lazy" alt="On the left Alex sends the host db-01 to Sam; on the right Sam sees who sent it, with the fingerprint, and accepts it"></div>
     </div>
   </section>
 
+  <section id="alternatives">
+    <div class="wrap">
+      <h2>Looking for an alternative to Termius, MobaXterm or PuTTY on Linux?</h2>
+      <p class="intro">Lemuri is for people who want one place for their servers without a cloud account or a subscription. How it compares with the tools people usually come from:</p>
+      <div class="grid compare">
+        <div class="card">
+          <h3>Termius alternative</h3>
+          <p>Termius syncs hosts through its cloud, with an account, and keeps team sharing for paid plans. Lemuri keeps everything on your PC and shares hosts end to end, for free, with no account.</p>
+        </div>
+        <div class="card">
+          <h3>MobaXterm for Linux</h3>
+          <p>MobaXterm runs on Windows only. Lemuri brings the same idea to the Linux desktop: tabs, a session tree, SFTP next to the shell and a look at the server's health.</p>
+        </div>
+        <div class="card">
+          <h3>PuTTY with tabs</h3>
+          <p>PuTTY opens one window per session and moves files with separate tools. Lemuri has tabs, split panes, a host tree and SFTP built into the terminal.</p>
+        </div>
+        <div class="card">
+          <h3>Tabby without Electron</h3>
+          <p>Tabby is open source and built on Electron. Lemuri is open source too, written in C++ with Qt: a small package that starts at once and uses little memory.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <section id="how">
     <div class="wrap split">
       <div>
-        <h2>Move files to and from a server</h2>
-        <p class="intro">Over the SSH connection already open. No second login, no extra SFTP client.</p>
+        <h2>How to transfer files to a server over SSH</h2>
+        <p class="intro">Over the SSH connection already open. No second login, no separate SFTP client.</p>
         <ol class="steps">
-          <li><strong>Go to the folder</strong><code>cd</code> where the files should go. Lemuri follows the shell's folder (OSC 7 or <em>Interactive mode</em>). Otherwise files go to your home.</li>
-          <li><strong>Drop the files, or pick them</strong>Drag files or folders onto the terminal. Or right-click › <em>Upload files to the current folder…</em>.</li>
-          <li><strong>Or bring one down</strong>After <code>ls</code>, right-click a name › <em>Download "name"…</em>. Works with <code>ls /var/log</code> too.</li>
+          <li><strong>Go to the folder</strong><code>cd</code> where the files should go. Lemuri follows the shell's folder (OSC 7 or <em>Interactive mode</em>); otherwise files go to your home.</li>
+          <li><strong>Drop the files</strong>Drag files or folders onto the terminal, or right-click › <em>Upload files to the current folder…</em>.</li>
+          <li><strong>Or bring one down</strong>After <code>ls</code>, right-click a name › <em>Download</em>. Works with <code>ls /var/log</code> too.</li>
           <li><strong>Confirm</strong>Lemuri shows what would be overwritten. Nothing moves until you say yes.</li>
-          <li><strong>Watch it go</strong>Progress and cancel in the status bar. Files keep a temporary name until complete. Symlinks are not followed.</li>
+          <li><strong>Watch it go</strong>Progress and cancel in the status bar. Files keep a temporary name until complete; symlinks are not followed.</li>
         </ol>
       </div>
       <div>
-        <h2>Share over the local network</h2>
-        <p class="intro">Two PCs on the same network pass hosts directly. Sealed and signed. Off until you turn it on.</p>
+        <h2>How to share hosts over the local network</h2>
+        <p class="intro">Two PCs on the same network pass hosts directly, sealed and signed. Off until you turn it on.</p>
         <ol class="steps">
-          <li><strong>Turn it on, on both PCs</strong><em>Settings</em> › <em>Local network</em>, or the <em>Team</em> panel. Private addresses only, on UDP 47820 and TCP 47821.</li>
-          <li><strong>Connect them, once</strong>Click <em>Connect…</em> on the other PC. Check the 6-digit code matches on both screens. Not listed? Use <em>Add by address…</em>.</li>
-          <li><strong>Send a host</strong>Right-click the host › <em>Send to team…</em>. Add the password and a note if you like. Your private key never leaves your PC.</li>
+          <li><strong>Turn it on, on both PCs</strong><em>Settings</em> › <em>Local network</em>, or the <em>Team</em> page. Private addresses only, on UDP 47820 and TCP 47821.</li>
+          <li><strong>Connect them, once</strong>Click <em>Connect…</em> on the other PC and check that the 6-digit code matches on both screens.</li>
+          <li><strong>Send a host</strong>Right-click the host › <em>Send to team…</em>. Your private key never leaves your PC.</li>
           <li><strong>The other PC accepts</strong>It shows who sent it. Accept into a folder, decline, or keep it for later.</li>
         </ol>
-        <p class="note">Firewall in the way? Lemuri shows the command, like <code>sudo ufw allow 47820/udp &amp;&amp; sudo ufw allow 47821/tcp</code>. Not on the same network? Send an encrypted text instead.</p>
+        <p class="note">Firewall in the way? Lemuri shows the command, like <code>sudo ufw allow 47820/udp &amp;&amp; sudo ufw allow 47821/tcp</code>.</p>
       </div>
     </div>
   </section>
 
   <section id="download">
     <div class="wrap">
-      <h2>Get Lemuri</h2>
-      <p class="intro" style="max-width:none">Free and open source, MIT. About 1.3&nbsp;MB. Get it from the PPA, the Debian repository, or as a .deb.</p>
+      <h2>Install Lemuri on Ubuntu and Debian</h2>
+      <p class="intro" style="max-width:none">Free and open source, MIT. About 1.3&nbsp;MB. From the PPA, the Debian repository, or as a .deb.</p>
       <div class="install">
-        <div>
-          <p style="margin:0 0 10px;color:var(--muted)">Ubuntu 24.04, 26.04 or 26.10: use the PPA. apt keeps it updated.</p>
-          <div class="terminal">
-            <div><span class="p">$ </span>sudo add-apt-repository ppa:al-redai/lemuri</div>
-            <div><span class="p">$ </span>sudo apt install lemuri</div>
-          </div>
-          <p style="margin:22px 0 10px;color:var(--muted)">Debian 13 (on Debian 12, use <code>Debian_12</code>):</p>
-          <div class="terminal">
-            <div><span class="p">$ </span>curl -fsSL https://download.opensuse.org/repositories/home:alredai:lemuri/Debian_13/Release.key | gpg --dearmor | sudo tee /etc/apt/keyrings/lemuri.gpg &gt;/dev/null</div>
-            <div><span class="p">$ </span>echo "deb [signed-by=/etc/apt/keyrings/lemuri.gpg] https://download.opensuse.org/repositories/home:/alredai:/lemuri/Debian_13/ /" | sudo tee /etc/apt/sources.list.d/lemuri.list</div>
-            <div><span class="p">$ </span>sudo apt update &amp;&amp; sudo apt install lemuri</div>
-          </div>
-          <p style="margin:22px 0 10px;color:var(--muted)">Other Ubuntu releases and derivatives: get the .deb. It updates itself.</p>
-          <p style="margin:0 0 14px"><a class="btn primary link-release" href="https://github.com/getlemuri/lemuri/releases/latest">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12M7 10l5 5 5-5M5 21h14"/></svg>
-            <span>Download the .deb</span></a></p>
-          <p style="margin:0 0 10px;color:var(--muted)">Then install it:</p>
-          <div class="terminal">
-            <div><span class="p">$ </span>sudo apt install ./lemuri_*_amd64.deb</div>
-          </div>
-          <p style="margin:22px 0 10px;color:var(--muted)">Or build it. You need Qt 6.4+, libvterm, libssh, libargon2 and OpenSSL:</p>
-          <div class="terminal">
-            <div><span class="p">$ </span>sudo apt install qt6-base-dev libvterm-dev libxcb1-dev libssh-dev libargon2-dev libssl-dev cmake ninja-build</div>
-            <div><span class="p">$ </span>git clone <span class="url-repo">https://github.com/getlemuri/lemuri</span></div>
-            <div><span class="p">$ </span>cd lemuri</div>
-            <div><span class="p">$ </span>cmake -S . -B build -G Ninja &amp;&amp; cmake --build build</div>
-            <div><span class="p">$ </span>build/lemuri</div>
-          </div>
+        <h3 class="os">Ubuntu 24.04, 26.04 and 26.10 (PPA)</h3>
+        <p class="lead">apt keeps it up to date with the rest of the system.</p>
+        <div class="terminal">
+          <div><span class="p">$ </span>sudo add-apt-repository ppa:al-redai/lemuri</div>
+          <div><span class="p">$ </span>sudo apt install lemuri</div>
         </div>
+        <h3 class="os">Debian 12 and 13, amd64 and arm64</h3>
+        <p class="lead">From the repository built by the openSUSE Build Service. On Debian 12, write <code>Debian_12</code> instead of <code>Debian_13</code>.</p>
+        <div class="terminal">
+          <div><span class="p">$ </span>curl -fsSL https://download.opensuse.org/repositories/home:alredai:lemuri/Debian_13/Release.key | gpg --dearmor | sudo tee /etc/apt/keyrings/lemuri.gpg &gt;/dev/null</div>
+          <div><span class="p">$ </span>echo "deb [signed-by=/etc/apt/keyrings/lemuri.gpg] https://download.opensuse.org/repositories/home:/alredai:/lemuri/Debian_13/ /" | sudo tee /etc/apt/sources.list.d/lemuri.list</div>
+          <div><span class="p">$ </span>sudo apt update &amp;&amp; sudo apt install lemuri</div>
+        </div>
+        <h3 class="os">Other Ubuntu releases and derivatives (.deb)</h3>
+        <p class="lead">For Ubuntu 24.04 or newer and Debian 13 or newer, Linux Mint 22 included. It updates itself.</p>
+        <p style="margin:0 0 14px"><a class="btn primary link-release" href="https://github.com/getlemuri/lemuri/releases/latest">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12M7 10l5 5 5-5M5 21h14"/></svg>
+          <span>Download the .deb</span></a></p>
+        <div class="terminal">
+          <div><span class="p">$ </span>sudo apt install ./lemuri_*_amd64.deb</div>
+        </div>
+        <h3 class="os">Build from source</h3>
+        <p class="lead">Fedora, Arch and the others, for now. You need Qt 6.4+, libvterm, libssh, libargon2 and OpenSSL.</p>
+        <div class="terminal">
+          <div><span class="p">$ </span>sudo apt install qt6-base-dev libvterm-dev libxcb1-dev libssh-dev libargon2-dev libssl-dev cmake ninja-build</div>
+          <div><span class="p">$ </span>git clone <span class="url-repo">https://github.com/getlemuri/lemuri</span></div>
+          <div><span class="p">$ </span>cd lemuri</div>
+          <div><span class="p">$ </span>cmake -S . -B build -G Ninja &amp;&amp; cmake --build build</div>
+          <div><span class="p">$ </span>build/lemuri</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="faq" class="team">
+    <div class="wrap">
+      <h2>Frequently asked questions</h2>
+      <div class="faq">
+        <details><summary><h3>Is Lemuri free?</h3></summary><p>Yes. Lemuri is open source under the MIT license. There is no account, no subscription and no paid tier.</p></details>
+        <details><summary><h3>Which Linux distributions does Lemuri run on?</h3></summary><p>Ubuntu 24.04, 26.04 and 26.10 from the PPA; Debian 12 and 13 (amd64 and arm64) from the openSUSE Build Service repository; the .deb from GitHub on Ubuntu 24.04 or newer and Debian 13 or newer. Elsewhere it builds from source with Qt 6.4 or newer.</p></details>
+        <details><summary><h3>Does Lemuri run on Windows or macOS?</h3></summary><p>Not yet. Lemuri is developed and tested on Linux. It builds on macOS from source, but there is no tested Mac release yet, and Windows is not supported.</p></details>
+        <details><summary><h3>Can I import my ~/.ssh/config?</h3></summary><p>Yes. Lemuri lists every Host of <code>~/.ssh/config</code> in a table, with <code>ProxyJump</code> and keys, and you tick the ones to import. Duplicates and git services start unticked.</p></details>
+        <details><summary><h3>Do I need to install an agent on my servers?</h3></summary><p>No. CPU, memory, disks, uptime and pending updates are read over the SSH connection with standard commands.</p></details>
+        <details><summary><h3>Where are my passwords stored?</h3></summary><p>In an encrypted vault on your computer, in <code>~/.lemuri</code>: AES-GCM with a key derived from your master password with Argon2id. Passphrases of SSH keys are never saved.</p></details>
+        <details><summary><h3>How can a team share hosts without a server?</h3></summary><p>Each person has a key pair. A host is sealed for the receiver and signed by the sender, then sent directly over the local network or as an encrypted text by email or chat. Keys are exchanged once, checked by fingerprint or by a 6-digit code on the same network.</p></details>
+        <details><summary><h3>Can I open a saved server from my usual terminal?</h3></summary><p>Yes. <code>lemuri --ssh NAME</code> opens the shell of a saved server in the terminal you type it in, with its key, jump hosts and vault password. <code>lemuri --ssh</code> alone lists the servers.</p></details>
+        <details><summary><h3>What does Lemuri do on my servers without being asked?</h3></summary><p>It checks whether each server answers on its SSH port and keeps a connection open to read its resources. <em>Settings › Servers › Never</em> turns both off. The details are in <a href="https://github.com/getlemuri/lemuri/blob/main/SECURITY.md"><code>SECURITY.md</code></a>.</p></details>
       </div>
     </div>
   </section>
@@ -565,8 +703,8 @@
 
 <footer>
   <div class="wrap">
-    <span>Lemuri · MIT license</span>
-    <span><a class="link-github" href="https://github.com/getlemuri/lemuri">GitHub</a> · <a class="link-security" href="https://github.com/getlemuri/lemuri/security/advisories/new">Report a security issue</a></span>
+    <span>Lemuri, the open-source SSH client for Linux · MIT license</span>
+    <span><a class="link-github" href="https://github.com/getlemuri/lemuri">GitHub</a> · <a href="https://github.com/getlemuri/lemuri/releases">Releases</a> · <a href="https://github.com/getlemuri/lemuri/blob/main/CHANGELOG.md">Changelog</a> · <a href="https://github.com/getlemuri/lemuri/blob/main/SECURITY.md">Security</a> · <a class="link-security" href="https://github.com/getlemuri/lemuri/security/advisories/new">Report a security issue</a></span>
   </div>
 </footer>
 
@@ -666,7 +804,7 @@
   (() => {
     const section = document.getElementById("gallery"), frame = section.querySelector(".stage"), ring = section.querySelector(".ring");
     const slides = [...ring.querySelectorAll(".slide")], n = slides.length, step = 360 / n;
-    const title = section.querySelector(".story h3"), text = section.querySelector(".story p"), dots = section.querySelector(".dots");
+    const title = section.querySelector(".story .story-title"), text = section.querySelector(".story p:last-child"), dots = section.querySelector(".dots");
     const still = matchMedia("(prefers-reduced-motion: reduce)").matches;
     let current = 0, turn = 0, radius = 0, hovered = false, drag = null, justDragged = false;
 
